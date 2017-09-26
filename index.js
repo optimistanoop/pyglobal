@@ -5,3 +5,5 @@ function range(limit){
 	}
 	return result;
 }
+
+module.exports = {range};
