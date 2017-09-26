@@ -6,4 +6,8 @@ function range(limit){
 	return result;
 }
 
-module.exports = {range};
+
+function max( ... arr){
+	return Math.max(...arr);
+}
+module.exports = {range, max};
