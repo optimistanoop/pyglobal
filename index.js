@@ -5,5 +5,3 @@ function range(limit){
 	}
 	return result;
 }
-
-export default {range};

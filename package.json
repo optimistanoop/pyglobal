@@ -1,6 +1,6 @@
 {
   "name": "pyglobal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "\"pyglobal empowers us to use all global functions available in python\"",
   "main": "index.js",
   "scripts": {
