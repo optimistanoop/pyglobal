@@ -1,0 +1,11 @@
+{
+  "name": "pyglobal",
+  "version": "1.0.0",
+  "description": "\"pyglobal empowers us to use all global functions available in python\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
