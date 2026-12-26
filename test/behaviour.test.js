@@ -250,7 +250,7 @@ test('input()', () => {
 test('named ES module imports', () => {
   const url = require('url').pathToFileURL(path.join(__dirname, '..', 'index.js')).href;
   const code = `import def, { range, eval as ev, super as sup, ValueError } from ${JSON.stringify(url)};` +
-    "console.log(def.len(range(3)), ev('1+1'), typeof sup, new ValueError('x').name)";
+    "console.log([def.len(range(3)), ev('1+1'), typeof sup, new ValueError('x').name].join(' '))";
   const r = spawnSync(process.execPath, ['--input-type=module', '-e', code], { encoding: 'utf8' });
   assert.strictEqual(r.stdout.trim(), '3 2 function ValueError', r.stderr);
 });
