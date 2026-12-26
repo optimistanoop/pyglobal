@@ -1,0 +1,20 @@
+{
+  "name": "pyglobal",
+  "version": "2.0.0",
+  "description": "Python's built-in functions for JavaScript, with the same names, parameters and results",
+  "repository": { "type": "git", "url": "git+https://github.com/optimistanoop/pyglobal.git" },
+  "homepage": "https://github.com/optimistanoop/pyglobal#readme",
+  "bugs": "https://github.com/optimistanoop/pyglobal/issues",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "lib"],
+  "browser": { "fs": false, "path": false, "module": false },
+  "engines": { "node": ">=16" },
+  "scripts": {
+    "test": "node --test test/python.test.js test/behaviour.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": ["python", "builtins", "built-in functions", "range", "zip", "enumerate", "sorted", "print", "len"],
+  "author": "",
+  "license": "ISC"
+}
